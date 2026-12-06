@@ -1,0 +1,9 @@
+*
+!.gitignore
+!Dockerfile
+!graphe*.png
+!*etape*
+!README.md
+!Rapport_PSIR.docx
+!simulation_brouillage.py
+!requirements.txt
